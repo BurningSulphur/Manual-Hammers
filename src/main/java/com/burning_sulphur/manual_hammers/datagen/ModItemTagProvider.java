@@ -51,6 +51,10 @@ public class ModItemTagProvider extends ItemTagsProvider {
         if (ModList.get().isLoaded("enderitemod")) {
             hammerItems.add(ModItems.ENDERITE_HAMMER.getId());
         }
+        if (ModList.get().isLoaded("curiosities")) {
+            hammerItems.add(ModItems.INVAR_HAMMER.getId());
+            hammerItems.add(ModItems.ALUMINUM_HAMMER.getId());
+        }
 
 
 
@@ -79,7 +83,10 @@ public class ModItemTagProvider extends ItemTagsProvider {
                 .addOptional(ModItems.ENDERITE_HAMMER.getId());
         tag(externalTag("enderitemod", "enderite_items"))
                 .addOptional(ModItems.ENDERITE_HAMMER.getId());
-
+        tag(externalTag("curiosities", "invar_tools"))
+                .addOptional(ModItems.INVAR_HAMMER.getId());
+        tag(externalTag("curiosities", "aluminum_tools"))
+                .addOptional(ModItems.ALUMINUM_HAMMER.getId());
 
     }
 

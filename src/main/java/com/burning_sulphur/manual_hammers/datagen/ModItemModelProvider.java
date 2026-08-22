@@ -18,5 +18,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(ModItems.GOBBER_HAMMER_NETHER.get());
         basicItem(ModItems.GOBBER_HAMMER_END.get());
         basicItem(ModItems.ENDERITE_HAMMER.get());
+        basicItem(ModItems.INVAR_HAMMER.get());
+        basicItem(ModItems.ALUMINUM_HAMMER.get());
     }
 }

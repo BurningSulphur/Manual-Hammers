@@ -2,6 +2,7 @@ package com.burning_sulphur.manual_hammers.item;
 
 import com.burning_sulphur.manual_hammers.ManualHammers;
 import com.evandev.manual_labour.content.item.HammerItem;
+import com.syndicatemc.curiosities.core.registry.CItems;
 import net.enderitemc.enderitemod.materials.EnderiteMaterial;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Tiers;
@@ -49,6 +50,13 @@ public class ModItems {
             : null;
     public static final DeferredItem<Item> ENDERITE_HAMMER = ModList.get().isLoaded("enderitemod")
             ? ITEMS.register("enderite_hammer", () -> new HammerItem(EnderiteMaterial.ENDERITE, 6.0f, -3.1f, new Item.Properties()))
+            : null;
+
+    public static final DeferredItem<Item> INVAR_HAMMER = ModList.get().isLoaded("curiosities")
+            ? ITEMS.register("invar_hammer", () -> new HammerItem(CItems.INVAR_TIER, 6.0f, -3.1f, new Item.Properties()))
+            : null;
+    public static final DeferredItem<Item> ALUMINUM_HAMMER = ModList.get().isLoaded("curiosities")
+            ? ITEMS.register("aluminum_hammer", () -> new HammerItem(CItems.ALUMINUM_TIER, 6.0f, -3.1f, new Item.Properties()))
             : null;
 
     public static void register(IEventBus eventBus){

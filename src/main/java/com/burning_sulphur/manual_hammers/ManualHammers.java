@@ -80,6 +80,10 @@ public class ManualHammers {
             event.accept(ModItems.GOBBER_HAMMER_END.get());
         }if (ModItems.ENDERITE_HAMMER != null && (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES)) {
             event.accept(ModItems.ENDERITE_HAMMER.get());
+        }if (ModItems.ALUMINUM_HAMMER != null && (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES)) {
+            event.accept(ModItems.ALUMINUM_HAMMER.get());
+        }if (ModItems.INVAR_HAMMER != null && (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES)) {
+            event.accept(ModItems.INVAR_HAMMER.get());
         }
     }
 

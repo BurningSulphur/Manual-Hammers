@@ -208,6 +208,10 @@ dependencies {
     implementation "curse.maven:shulkerboxtooltip-315811:7768285"
 
 
+    //curiosities
+    implementation "curse.maven:curiosities-syndicate-1489190:7893051"
+    implementation "curse.maven:blueprint-382216:8397829"
+
     // JEI
     compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:19.27.0.340"
     runtimeOnly "mezz.jei:jei-${minecraft_version}-neoforge:19.27.0.340"

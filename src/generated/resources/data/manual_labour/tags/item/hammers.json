@@ -19,6 +19,14 @@
     {
       "id": "manual_hammers:enderite_hammer",
       "required": false
+    },
+    {
+      "id": "manual_hammers:invar_hammer",
+      "required": false
+    },
+    {
+      "id": "manual_hammers:aluminum_hammer",
+      "required": false
     }
   ]
 }
