@@ -27,6 +27,34 @@
     {
       "id": "manual_hammers:aluminum_hammer",
       "required": false
+    },
+    {
+      "id": "manual_hammers:kobold_iron_hammer",
+      "required": false
+    },
+    {
+      "id": "manual_hammers:neptunium_hammer",
+      "required": false
+    },
+    {
+      "id": "manual_hammers:silex_hammer",
+      "required": false
+    },
+    {
+      "id": "manual_hammers:draco_arcanus_hammer",
+      "required": false
+    },
+    {
+      "id": "manual_hammers:nether_quartz_hammer",
+      "required": false
+    },
+    {
+      "id": "manual_hammers:certus_quartz_hammer",
+      "required": false
+    },
+    {
+      "id": "manual_hammers:fluix_hammer",
+      "required": false
     }
   ]
 }

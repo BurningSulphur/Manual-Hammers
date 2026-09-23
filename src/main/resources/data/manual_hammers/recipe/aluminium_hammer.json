@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "curiosities"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "tag": "c:ingots/aluminum"
+  },
+  "base": {
+    "item": "manual_labour:iron_hammer"
+  },
+  "result": {
+    "count": 1,
+    "id": "manual_hammers:aluminum_hammer"
+  },
+  "template": {
+    "item": "curiosities:aluminum_upgrade_smithing_template"
+  }
+}

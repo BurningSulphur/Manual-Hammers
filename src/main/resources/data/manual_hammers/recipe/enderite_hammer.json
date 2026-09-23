@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderitemod"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "enderitemod:enderite_ingot"
+  },
+  "base": {
+    "item": "manual_labour:netherite_hammer"
+  },
+  "result": {
+    "count": 1,
+    "id": "manual_hammers:enderite_hammer"
+  },
+  "template": {
+    "item": "enderitemod:enderite_upgrade_smithing_template"
+  }
+}

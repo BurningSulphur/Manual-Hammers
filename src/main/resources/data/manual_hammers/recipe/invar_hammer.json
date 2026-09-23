@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "curiosities"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "tag": "c:ingots/invar"
+  },
+  "base": {
+    "item": "manual_labour:diamond_hammer"
+  },
+  "result": {
+    "count": 1,
+    "id": "manual_hammers:invar_hammer"
+  },
+  "template": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  }
+}

@@ -6,5 +6,12 @@
   "item.manual_hammers.gobber_hammer_end": "End Workshop Hammer",
   "item.manual_hammers.enderite_hammer": "Enderite Hammer",
   "item.manual_hammers.invar_hammer": "Invar Hammer",
-  "item.manual_hammers.aluminum_hammer": "Aluminum Hammer"
+  "item.manual_hammers.aluminum_hammer": "Aluminum Hammer",
+  "item.manual_hammers.kobold_iron_hammer": "Kobold Iron Hammer",
+  "item.manual_hammers.neptunium_hammer": "Neptunium Hammer",
+  "item.manual_hammers.silex_hammer": "Silex Hammer",
+  "item.manual_hammers.draco_arcanus_hammer": "Draco Arcanus Hammer",
+  "item.manual_hammers.nether_quartz_hammer": "Nether Quartz Hammer",
+  "item.manual_hammers.certus_quartz_hammer": "Certus Quartz Hammer",
+  "item.manual_hammers.fluix_hammer": "Fluix Hammer"
 }

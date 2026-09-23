@@ -84,6 +84,20 @@ public class ManualHammers {
             event.accept(ModItems.ALUMINUM_HAMMER.get());
         }if (ModItems.INVAR_HAMMER != null && (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES)) {
             event.accept(ModItems.INVAR_HAMMER.get());
+        }if (ModItems.KOBOLD_IRON_HAMMER != null && (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES)) {
+            event.accept(ModItems.KOBOLD_IRON_HAMMER.get());
+        }if (ModItems.NEPTUNIUM_HAMMER != null && (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES)) {
+            event.accept(ModItems.NEPTUNIUM_HAMMER.get());
+        }if (ModItems.SILEX_HAMMER != null && (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES)) {
+            event.accept(ModItems.SILEX_HAMMER.get());
+        }if (ModItems.DRACO_ARCANUS_HAMMER != null && (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES)) {
+            event.accept(ModItems.DRACO_ARCANUS_HAMMER.get()); // the draco tools are unobtainable atm
+        }if (ModItems.NETHER_QUARTZ_HAMMER != null && (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES)) {
+            event.accept(ModItems.NETHER_QUARTZ_HAMMER.get());
+        }if (ModItems.CERTUS_QUARTZ_HAMMER != null && (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES)) {
+            event.accept(ModItems.CERTUS_QUARTZ_HAMMER.get());
+        }if (ModItems.FLUIX_HAMMER != null && (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES)) {
+            event.accept(ModItems.FLUIX_HAMMER.get());
         }
     }
 

@@ -212,6 +212,23 @@ dependencies {
     implementation "curse.maven:curiosities-syndicate-1489190:7893051"
     implementation "curse.maven:blueprint-382216:8397829"
 
+    //kobolds
+    implementation "curse.maven:kobolds-484967:8198851"
+
+    //aquaculture 2
+    implementation "curse.maven:aquaculture-60028:7901588"
+
+    //sweety's archeology
+    implementation "curse.maven:sweety-archeo-1138355:6922114"
+
+    //forbidden and arcanus
+    implementation "curse.maven:forbidden-arcanus-309858:6875895"
+    implementation "curse.maven:valhelsia-core-416935:6296775"
+
+// applied energistics 2
+    implementation "curse.maven:applied-energistics-2-223794:7027323"
+    implementation "curse.maven:guideme-1173950:8420861"
+
     // JEI
     compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:19.27.0.340"
     runtimeOnly "mezz.jei:jei-${minecraft_version}-neoforge:19.27.0.340"

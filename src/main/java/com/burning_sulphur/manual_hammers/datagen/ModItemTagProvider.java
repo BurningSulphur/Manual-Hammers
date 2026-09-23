@@ -55,6 +55,23 @@ public class ModItemTagProvider extends ItemTagsProvider {
             hammerItems.add(ModItems.INVAR_HAMMER.getId());
             hammerItems.add(ModItems.ALUMINUM_HAMMER.getId());
         }
+        if (ModList.get().isLoaded("kobolds")) {
+            hammerItems.add(ModItems.KOBOLD_IRON_HAMMER.getId());
+        }
+        if (ModList.get().isLoaded("aquaculture")) {
+            hammerItems.add(ModItems.NEPTUNIUM_HAMMER.getId());
+        }
+        if (ModList.get().isLoaded("sweety_archaeology")) {
+            hammerItems.add(ModItems.SILEX_HAMMER.getId());
+        }
+        if (ModList.get().isLoaded("forbidden_arcanus")) {
+            hammerItems.add(ModItems.DRACO_ARCANUS_HAMMER.getId());
+        }
+        if (ModList.get().isLoaded("ae2")) {
+            hammerItems.add(ModItems.NETHER_QUARTZ_HAMMER.getId());
+            hammerItems.add(ModItems.CERTUS_QUARTZ_HAMMER.getId());
+            hammerItems.add(ModItems.FLUIX_HAMMER.getId());
+        }
 
 
 
@@ -87,6 +104,9 @@ public class ModItemTagProvider extends ItemTagsProvider {
                 .addOptional(ModItems.INVAR_HAMMER.getId());
         tag(externalTag("curiosities", "aluminum_tools"))
                 .addOptional(ModItems.ALUMINUM_HAMMER.getId());
+
+        tag(ModTags.Items.QUARTZ_HAMMER).addOptional(ModItems.CERTUS_QUARTZ_HAMMER.getId());
+        tag(ModTags.Items.QUARTZ_HAMMER).addOptional(ModItems.NETHER_QUARTZ_HAMMER.getId());
 
     }
 

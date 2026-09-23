@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "manual_hammers:certus_quartz_hammer",
+      "required": false
+    },
+    {
+      "id": "manual_hammers:nether_quartz_hammer",
+      "required": false
+    }
+  ]
+}

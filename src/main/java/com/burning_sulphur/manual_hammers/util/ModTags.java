@@ -18,7 +18,7 @@ public class ModTags {
     public static class Items{
         //public static final TagKey<Item> TEST = createTag ("test");
         public static final TagKey<Item> TOOLS_HAMMER = ItemTags.create(ResourceLocation.fromNamespaceAndPath("c", "tools/hammer"));
-
+        public static final TagKey<Item> QUARTZ_HAMMER = ItemTags.create(ResourceLocation.fromNamespaceAndPath(ManualHammers.MOD_ID, "quartz_hammer"));
 
         private static TagKey<Item> createTag(String name) {
             return ItemTags.create(ResourceLocation.fromNamespaceAndPath(ManualHammers.MOD_ID, name));
