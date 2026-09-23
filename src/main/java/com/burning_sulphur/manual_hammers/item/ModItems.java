@@ -133,26 +133,26 @@ public class ModItems {
             ? ITEMS.register("gobber_hammer_end", () -> new HammerItem(ToolMaterialTiers.END_GOBBER, 6.0f, -3.1f, new Item.Properties()))
             : null;
     public static final DeferredItem<Item> ENDERITE_HAMMER = ModList.get().isLoaded("enderitemod")
-            ? ITEMS.register("enderite_hammer", () -> new HammerItem(EnderiteMaterial.ENDERITE, 6.0f, -3.1f, new Item.Properties()))
+            ? ITEMS.register("enderite_hammer", () -> new HammerItem(EnderiteMaterial.ENDERITE, 9.0f, -3.0f, new Item.Properties()))
             : null;
 
     public static final DeferredItem<Item> INVAR_HAMMER = ModList.get().isLoaded("curiosities")
-            ? ITEMS.register("invar_hammer", () -> new HammerItem(CItems.INVAR_TIER, 6.0f, -3.1f, new Item.Properties()))
+            ? ITEMS.register("invar_hammer", () -> new HammerItem(CItems.INVAR_TIER, 6.0f, -3.0f, new Item.Properties()))
             : null;
     public static final DeferredItem<Item> ALUMINUM_HAMMER = ModList.get().isLoaded("curiosities")
             ? ITEMS.register("aluminum_hammer", () -> new HammerItem(CItems.ALUMINUM_TIER, 6.0f, -3.1f, new Item.Properties()))
             : null;
     public static final DeferredItem<Item> KOBOLD_IRON_HAMMER = ModList.get().isLoaded("kobolds")
-            ? ITEMS.register("kobold_iron_hammer", () -> new HammerItem(KoboldsItems.KOBOLD_IRON, 6.0f, -3.1f, new Item.Properties()))
+            ? ITEMS.register("kobold_iron_hammer", () -> new HammerItem(KoboldsItems.KOBOLD_IRON, 4.0f, -2.9f, new Item.Properties()))
             : null;
     public static final DeferredItem<Item> NEPTUNIUM_HAMMER = ModList.get().isLoaded("aquaculture")
-            ? ITEMS.register("neptunium_hammer", () -> new HammerItem(AquacultureAPI.MATS.NEPTUNIUM, 6.0f, -3.1f, new Item.Properties()))
+            ? ITEMS.register("neptunium_hammer", () -> new HammerItem(AquacultureAPI.MATS.NEPTUNIUM, 6.0f, -3.0f, new Item.Properties()))
             : null;
     public static final DeferredItem<Item> SILEX_HAMMER = ModList.get().isLoaded("sweety_archaeology")
-            ? ITEMS.register("silex_hammer", () -> new HammerItem(SILEX_TIER, 6.0f, -3.1f, new Item.Properties()))
+            ? ITEMS.register("silex_hammer", () -> new HammerItem(SILEX_TIER, 3.0f, -3.1f, new Item.Properties()))
             : null;
     public static final DeferredItem<Item> DRACO_ARCANUS_HAMMER = ModList.get().isLoaded("forbidden_arcanus")
-            ? ITEMS.register("draco_arcanus_hammer", () -> new HammerItem(ModTiers.REINFORCED_DEORUM, 6.0f, -3.1f, new Item.Properties()))
+            ? ITEMS.register("draco_arcanus_hammer", () -> new HammerItem(ModTiers.DRACO_ARCANUS, 6.0f, -3.1f, new Item.Properties()))
             : null;
     public static final DeferredItem<Item> NETHER_QUARTZ_HAMMER = ModList.get().isLoaded("ae2")
             ? ITEMS.register("nether_quartz_hammer", () -> new HammerItem(NETHER_QUARTZ_TIER, 6.0f, -3.1f, new Item.Properties()))
